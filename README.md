@@ -34,7 +34,7 @@ Third-year **Mechatronics Engineering** student at Sri Krishna College of Engine
 - **Embedded Systems, IoT & PCB Design** — *Athith Mithra Industrial Technologies Pvt Ltd* (Nagercoil)
 - **Raspberry Pi Development** — *AB Technologies* (Chennai)
 - **Generative AI (Remote)** — *Aenexz Tech Private Limited*
-- 
+  
 
 ---
 
